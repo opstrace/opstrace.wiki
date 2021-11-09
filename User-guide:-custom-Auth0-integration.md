@@ -42,7 +42,7 @@ Screenshot:
 
 <img src="https://user-images.githubusercontent.com/265630/140337041-5d10133a-2892-4f14-993c-3db427f812b1.png" width="500" />
 
-### Take note of your client ID
+### Take note of the client ID
 
 Take note of the client ID associated with this Auth0 application. You will need it for creating the Opstrace instance. You can find the client ID at the top of the `Settings` tab in the `Basic Information` section (see screenshot above). In case of this demo walk-through the client ID is `ymRXFt75TfPDko2JBZRaGanDA8Zm2Anz`. Note that this is non-sensitive data.
 
