@@ -5,6 +5,7 @@ This user guide explains what to do on the Auth0 configuration side of things be
 ## Sign up to Auth0
 
 If you have not yet done so, sign up for a new user account at [auth0.com/signup](https://auth0.com/signup).
+A free-tier user account will do just fine.
 
 Here is a screenshot of the choices I made during account creation, for this user guide:
 
