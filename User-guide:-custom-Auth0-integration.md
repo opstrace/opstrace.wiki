@@ -1,6 +1,6 @@
 # User guide: Opstrace with a custom Auth0 integration
 
-This user guide explains what to do on the Auth0 configuration side of things _before_ you can fill the two Opstrace instance config parameters `custom_auth0_client_id` and `custom_auth0_domain` with meaningful values.
+This user guide explains what to do on the Auth0 configuration side of things before you can fill the two Opstrace instance config parameters `custom_auth0_client_id` and `custom_auth0_domain` with meaningful values.
 
 ## Sign up to Auth0
 
@@ -57,6 +57,8 @@ Fill the following four form fields with URLs specific to the DNS name of your O
 * Allowed Logout URLs: `https://<dns-name>/login` (that is not an oversight)
 * Allowed Web Origins: `https://<dns-name>`
 * Allowed Origins (CORS): `https://<dns-name>`
+
+Note that if you are using the Opstrace `custom_dns_name` parameter as documented [here](https://opstrace.com/docs/references/configuration#custom_dns_name) then `<dns-name>` above needs to of course correspond to that DNS name of choice.
 
 ### Configure token properties
 
