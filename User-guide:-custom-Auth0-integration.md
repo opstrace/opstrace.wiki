@@ -21,7 +21,7 @@ Screenshot:
 
 <img src="https://user-images.githubusercontent.com/265630/140336203-6ec1d02b-bd60-4992-af2b-a8ea6b451e94.png" width="500" />
 
-## Create application
+## Create Auth0 application
 
 Create a new Auth0 application in the newly created Auth0 tenant. The type of the application must be `Single Page Web Application`.
 
@@ -30,7 +30,7 @@ Choose an expressive name. I chose `jp-opstrace-demo-web-ui`. This application w
 <img src="https://user-images.githubusercontent.com/265630/140336273-8d29fa7e-b18e-4498-a265-edf3a9d7e83a.png" width="400" />
 
 
-## Configure application
+## Configure Auth0 application
 
 Go to the `Settings` tab of the newly created application.
 
@@ -103,9 +103,7 @@ Screenshot:
 This is required for making this integration work.
 Note that `https://user-cluster.opstrace.io/api` does not represent an actual API.
 
-# Opstrace instance setup
-
-## Instance configuration parameters
+## Opstrace instance setup
 
 When creating your Opstrace instance, set the two parameters `custom_auth0_client_id` and `custom_auth0_domain` accordingly. For example, I used:
 ```
@@ -113,7 +111,7 @@ custom_auth0_client_id: ymRXFt75Tf...
 custom_auth0_domain: jp-opstrace-demo.eu.auth0.com
 ```
 
-# Log in to the web UI of your Opstrace instance
+## Log in to the web UI of your Opstrace instance
 
 Access `https://<dns-name>` in your browser. It displays your custom Auth0 login screen. In this example it looked like this:
 
