@@ -101,7 +101,7 @@ Screenshot:
 <img src="https://user-images.githubusercontent.com/265630/140776680-57b3f38b-2d4b-4e7c-9d22-d8a3ff1860ca.png" width="400" />
 
 This is required for making this integration work.
-Note that `https://user-cluster.opstrace.io/api` does not represent an actual API.
+Note that `https://user-cluster.opstrace.io/api` does not represent an actual API endpoint. The API entry you create should have exactly this value and should not be customized, regardless of your DNS configuration.
 
 ## Opstrace instance setup
 
